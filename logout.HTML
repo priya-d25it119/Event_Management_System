@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Management - Logout</title>
+  <style>
+    /* Reusing existing styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    header {
+      background-color: #2c3e50;
+      padding: 20px;
+      color: #fff;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1515165562835-c3b8b57a2571') no-repeat center center/cover;
+      height: 60vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+    }
+
+    .logout-message {
+      text-align: center;
+      padding: 50px 20px;
+      color: #2c3e50;
+      font-size: 1.5rem;
+    }
+
+    .logout-message h2 {
+      margin-bottom: 20px;
+    }
+
+    .btn-logout {
+      background-color: #e74c3c;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      font-size: 1.2rem;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .btn-logout:hover {
+      background-color: #c0392b;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Event Management System</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="events.html">Events</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+
+  <div class="logout-message">
+    <h2>You have successfully logged out.</h2>
+    <p>Thank you for using our Event Management System.</p>
+    <p>Click below to return to the home page:</p>
+    <a href="index.html">
+      <button class="btn-logout">Back to Home</button>
+    </a>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Event Management System | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

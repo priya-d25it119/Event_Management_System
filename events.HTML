@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Management</title>
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f4;
+      color: #333;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+      position: relative;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    /* Hamburger Menu */
+    #menu-toggle {
+      display: none;
+    }
+
+    .menu-icon {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      width: 30px;
+      height: 21px;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+
+    .menu-icon span {
+      background-color: white;
+      height: 4px;
+      border-radius: 2px;
+    }
+
+    nav {
+      display: none;
+      position: absolute;
+      top: 60px;
+      right: 20px;
+      background-color: #2c3e50;
+      border-radius: 5px;
+      overflow: hidden;
+      z-index: 999;
+    }
+
+    nav a {
+      display: block;
+      padding: 10px 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background-color: #34495e;
+    }
+
+    #menu-toggle:checked ~ nav {
+      display: block;
+    }
+
+    /* Section Styling */
+    section {
+      display: none;
+      padding: 40px 20px;
+      text-align: center;
+      background-color: #fff;
+      animation: fadeIn 0.4s ease-in-out;
+    }
+
+    section:target {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Show home by default */
+    body:not(:has(:target)) #home {
+      display: block;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* Desktop nav */
+    @media (min-width: 768px) {
+      .menu-icon {
+        display: none;
+      }
+
+      nav {
+        display: flex !important;
+        position: static;
+        justify-content: center;
+        background: none;
+      }
+
+      nav a {
+        padding: 10px 20px;
+        display: inline-block;
+      }
+
+      #menu-toggle {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header and Hamburger -->
+  <header>
+    <h1>Event Management</h1>
+
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <!-- Navigation -->
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#events">Events</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Sections -->
+  <section id="home">
+    <h2>Welcome to Event Management</h2>
+    <p>Creating unforgettable events tailored to your vision. Explore our offerings below.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>We are a professional event planning team specializing in weddings, conferences, and private events since 2010. Our mission is to turn your dreams into reality.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <p>We offer full event management services including venue booking, catering, decoration, entertainment, and logistics for events of any size.</p>
+  </section>
+
+  <section id="events">
+    <h2>What's Coming Up</h2>
+    <ul style="list-style: none; padding: 0; font-size: 18px;">
+      <li><strong>Corporate Conference 2025</strong> – Jan 25, 2025</li>
+      <li><strong>Spring Wedding Expo</strong> – Mar 15, 2025</li>
+      <li><strong>Summer Gala Night</strong> – Jul 10, 2025</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions? Ready to plan an event?<br>
+      Email us at <a href="mailto:info@eventmanagement.com">info@eventmanagement.com</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Event Management System | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
